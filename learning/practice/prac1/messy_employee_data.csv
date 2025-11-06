@@ -1,0 +1,16 @@
+ID,Name,Department,Joining_Date,Salary,Performance_Score,Leaves_Taken
+1,Alice,IT,2021-01-10,50000,8.5,10.0
+2,Bob,HR,2020/03/15,60000,7.2,15.0
+3,Charlie,Finance,15-05-2019,,6.8,12.0
+4,David,IT,2022-07-01,58000,,11.0
+5,Eva,Finance,,62000,9.1,9.0
+6,Frank,HR,2018-11-23,55000,5.5,
+7,Grace,,2021/12/30,not available,7.8,13.0
+8,Hannah,Finance,2020-06-05,72000,8.0,8.0
+9,Ian,IT,2019-03-14,49000,6.0,14.0
+10,Jack,HR,2018-08-19,51000,7.5,15.0
+11,Kate,Fin@nce,2020-05-05,58000,8.8,12.0
+12,Liam,I.T,2021-07-22,60000,,10.0
+13,Mona,Hr,2022-01-15,,6.5,11.0
+14,Nina,finance,2019-09-10,65000,7.9,
+15,Oscar,IT,2021/03/11,70000,8.2,9.0

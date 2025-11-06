@@ -1,0 +1,11 @@
+OrderID,ShipMode,ShippingCost
+1,Standard,72
+2,Express,21
+3,Same Day,107
+4,Standard,57
+5,Express,149
+6,Standard,40
+7,Same Day,77
+8,Express,41
+9,Standard,108
+10,Same Day,68

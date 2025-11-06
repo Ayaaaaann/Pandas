@@ -1,0 +1,21 @@
+OrderID,Product,Category,CustomerName,Region,Date,Sales,Discount
+1,Laptop,Electronics,John Doe,North,2025-01-01,1326.0,0.05
+2,Mouse,Accessories,Jane Smith,South,2025-01-08,1659.0,0.1
+3,Keyboard,Accessories,Sam Brown,East,2025-01-15,1060.0,0.15
+4,Monitor,Electronics,Lisa Ray,West,2025-01-22,,
+5,Printer,Electronics,Michael Johnson,North,2025-01-29,1330.0,0.05
+6,Laptop,Electronics,John Doe,South,2025-02-05,1295.0,0.1
+7,Mouse,Accessories,Jane Smith,East,2025-02-12,1924.0,0.15
+8,Keyboard,Accessories,Sam Brown,West,2025-02-19,,
+9,Monitor,Electronics,Lisa Ray,North,2025-02-26,1838.0,0.05
+10,Printer,Electronics,Michael Johnson,South,2025-03-05,321.0,0.1
+11,Laptop,Electronics,John Doe,East,2025-03-12,666.0,0.15
+12,Mouse,Accessories,Jane Smith,West,2025-03-19,1438.0,
+13,Keyboard,Accessories,Sam Brown,North,2025-03-26,530.0,0.05
+14,Monitor,Electronics,Lisa Ray,South,2025-04-02,1682.0,0.1
+15,Printer,Electronics,Michael Johnson,East,2025-04-09,287.0,0.15
+16,Laptop,Electronics,John Doe,West,2025-04-16,,
+17,Mouse,Accessories,Jane Smith,North,2025-04-23,1323.0,0.05
+18,Keyboard,Accessories,Sam Brown,South,2025-04-30,1071.0,0.1
+19,Monitor,Electronics,Lisa Ray,East,2025-05-07,1887.0,0.15
+20,Printer,Electronics,Michael Johnson,West,2025-05-14,330.0,

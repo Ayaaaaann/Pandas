@@ -1,0 +1,64 @@
+Day,Time Slot,Activity,Hours
+Monday,6:00 AM - 7:00 AM,Wake up & Exercise,1
+Monday,7:00 AM - 8:00 AM,Breakfast,1
+Monday,9:00 AM - 1:00 PM,College/Work,4
+Monday,1:00 PM - 2:00 PM,Lunch,1
+Monday,2:00 PM - 5:00 PM,Study/Work,3
+Monday,6:00 PM - 7:00 PM,Evening Walk,1
+Monday,7:00 PM - 8:00 PM,Dinner,1
+Monday,9:00 PM - 11:00 PM,Relax/Leisure,2
+Monday,11:00 PM - 6:00 AM,Sleep,7
+Tuesday,6:00 AM - 7:00 AM,Wake up & Exercise,1
+Tuesday,7:00 AM - 8:00 AM,Breakfast,1
+Tuesday,9:00 AM - 1:00 PM,College/Work,4
+Tuesday,1:00 PM - 2:00 PM,Lunch,1
+Tuesday,2:00 PM - 5:00 PM,Study/Work,3
+Tuesday,6:00 PM - 7:00 PM,Evening Walk,1
+Tuesday,7:00 PM - 8:00 PM,Dinner,1
+Tuesday,9:00 PM - 11:00 PM,Relax/Leisure,2
+Tuesday,11:00 PM - 6:00 AM,Sleep,7
+Wednesday,6:00 AM - 7:00 AM,Wake up & Exercise,1
+Wednesday,7:00 AM - 8:00 AM,Breakfast,1
+Wednesday,9:00 AM - 1:00 PM,College/Work,4
+Wednesday,1:00 PM - 2:00 PM,Lunch,1
+Wednesday,2:00 PM - 5:00 PM,Study/Work,3
+Wednesday,6:00 PM - 7:00 PM,Evening Walk,1
+Wednesday,7:00 PM - 8:00 PM,Dinner,1
+Wednesday,9:00 PM - 11:00 PM,Relax/Leisure,2
+Wednesday,11:00 PM - 6:00 AM,Sleep,7
+Thursday,6:00 AM - 7:00 AM,Wake up & Exercise,1
+Thursday,7:00 AM - 8:00 AM,Breakfast,1
+Thursday,9:00 AM - 1:00 PM,College/Work,4
+Thursday,1:00 PM - 2:00 PM,Lunch,1
+Thursday,2:00 PM - 5:00 PM,Study/Work,3
+Thursday,6:00 PM - 7:00 PM,Evening Walk,1
+Thursday,7:00 PM - 8:00 PM,Dinner,1
+Thursday,9:00 PM - 11:00 PM,Relax/Leisure,2
+Thursday,11:00 PM - 6:00 AM,Sleep,7
+Friday,6:00 AM - 7:00 AM,Wake up & Exercise,1
+Friday,7:00 AM - 8:00 AM,Breakfast,1
+Friday,9:00 AM - 1:00 PM,College/Work,4
+Friday,1:00 PM - 2:00 PM,Lunch,1
+Friday,2:00 PM - 5:00 PM,Study/Work,3
+Friday,6:00 PM - 7:00 PM,Evening Walk,1
+Friday,7:00 PM - 8:00 PM,Dinner,1
+Friday,9:00 PM - 11:00 PM,Relax/Leisure,2
+Friday,11:00 PM - 6:00 AM,Sleep,7
+Saturday,6:00 AM - 7:00 AM,Wake up & Exercise,1
+Saturday,7:00 AM - 8:00 AM,Breakfast,1
+Saturday,9:00 AM - 1:00 PM,College/Work,4
+Saturday,1:00 PM - 2:00 PM,Lunch,1
+Saturday,2:00 PM - 5:00 PM,Study/Work,3
+Saturday,6:00 PM - 7:00 PM,Evening Walk,1
+Saturday,7:00 PM - 8:00 PM,Dinner,1
+Saturday,9:00 PM - 11:00 PM,Relax/Leisure,2
+Saturday,11:00 PM - 6:00 AM,Sleep,7
+Sunday,6:00 AM - 7:00 AM,Wake up & Exercise,1
+Sunday,7:00 AM - 8:00 AM,Breakfast,1
+Sunday,9:00 AM - 1:00 PM,College/Work,4
+Sunday,1:00 PM - 2:00 PM,Lunch,1
+Sunday,2:00 PM - 5:00 PM,Study/Work,3
+Sunday,6:00 PM - 7:00 PM,Evening Walk,1
+Sunday,7:00 PM - 8:00 PM,Dinner,1
+Sunday,9:00 PM - 11:00 PM,Relax/Leisure,2
+Sunday,11:00 PM - 6:00 AM,Sleep,7
